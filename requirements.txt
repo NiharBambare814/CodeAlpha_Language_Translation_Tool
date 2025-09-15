@@ -1,0 +1,6 @@
+ttkbootstrap
+deep-translator
+pyttsx3
+pyperclip
+
+    
